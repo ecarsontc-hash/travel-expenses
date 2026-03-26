@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Travel Expenses+</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    🎉 Just Launched! Use discount code <strong>4OTU2NW</strong> for early bird testers — <a href="mailto:reachingout@geekinacape.com">get in touch</a>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop,q=95/A0xlOxvg1nCroQqW/geek-in-a-cape-1-ALpe5p924XfjkEl7.png" alt="Travel Expenses+ logo">
+      </a>
+      <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Features</a></li>
+        <li><a href="instructions.html">Instructions</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>Get in Touch</h1>
+  </div>
+
+  <div class="content-wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>We'd love to hear from you</h2>
+        <p>At Geek in a Cape we are all about you. We love nothing more than 1:1, custom, personalised. So reach out... let us know how we can help or just get in touch.</p>
+        <p>Email us directly at <a href="mailto:reachingout@geekinacape.com">reachingout@geekinacape.com</a></p>
+        <p>Or join our <a href="https://groups.google.com/g/giac-travel-expenses" target="_blank">community support group</a> for help from other users.</p>
+      </div>
+
+      <div class="contact-form">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith">
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email Address <span style="color:#c0392b">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message <span style="color:#c0392b">*</span></label>
+            <textarea id="message" name="message" required placeholder="Tell us how we can help..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-green" style="width:100%">Send Message</button>
+          <p id="formStatus" style="margin-top:12px;font-size:0.875rem;text-align:center;color:var(--green-light);display:none;"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="https://geekinacape.com" class="footer-brand">Geek in a Cape</a>
+      <span class="footer-tagline">'Spired Solutions</span>
+      <a href="mailto:reachingout@geekinacape.com">reachingout@geekinacape.com</a>
+      <p class="footer-copy">© 2025. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>
+    // Note: For a real contact form on GitHub Pages, you'll need a service like
+    // Formspree (formspree.io) or Netlify Forms. Replace the action URL below.
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var status = document.getElementById('formStatus');
+      status.style.display = 'block';
+      status.textContent = '✓ Thanks! We\'ll be in touch soon. (To enable form sending, connect Formspree.io — see README.md)';
+    });
+  </script>
+</body>
+</html>

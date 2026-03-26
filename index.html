@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Expenses+ | Effortless Expense Management for Google Sheets</title>
+  <meta name="description" content="Manage your monthly travel expenses with our intuitive Google Sheets add-on designed for businesses. Log, calculate, and submit your monthly travel expenses effortlessly.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement-bar">
+    🎉 Just Launched! Use discount code <strong>4OTU2NW</strong> for early bird testers — <a href="mailto:reachingout@geekinacape.com">get in touch</a>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop,q=95/A0xlOxvg1nCroQqW/geek-in-a-cape-1-ALpe5p924XfjkEl7.png" alt="Travel Expenses+ logo">
+      </a>
+      <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Features</a></li>
+        <li><a href="instructions.html">Instructions</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-tag">Google Sheets Add-On</div>
+        <h1>Travel Expenses<span class="plus">+</span></h1>
+        <p class="hero-sub">Manage your monthly travel expenses with our intuitive Google Sheets add-on designed for businesses. Log, calculate, and submit your monthly travel expenses effortlessly.</p>
+        <a href="https://workspace.google.com/marketplace/app/travel_expenses+/465339415055" class="btn btn-primary" target="_blank">Install Free on Google Workspace</a>
+      </div>
+      <div class="hero-bg"></div>
+    </section>
+
+    <section class="testimonials">
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"Submitting expenses used to be one of those small jobs that just took too long. Travel Expenses+ is just exactly what I need."</p>
+        <span class="testimonial-author">— EP</span>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"WOW! this is just so easy... even fun; I love it!"</p>
+        <span class="testimonial-author">— JF</span>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-block">
+        <div class="feature-text">
+          <span class="feature-number">01</span>
+          <h2>Log &amp; Calculate Miles</h2>
+          <ul>
+            <li>Easily log and calculate miles travelled</li>
+            <li>Choose between car or bicycle in a simple dropdown</li>
+            <li>Use our integrated Google Maps sidebar to confirm locations</li>
+          </ul>
+        </div>
+        <div class="feature-image">
+          <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=358,fit=crop/A0xlOxvg1nCroQqW/screenshot-2025-05-04-at-1.44.21a-pm-ALpeNoXgzotJoep8.png" alt="Log and calculate miles in Travel Expenses+">
+        </div>
+      </div>
+
+      <div class="feature-block feature-block--reverse">
+        <div class="feature-text">
+          <span class="feature-number">02</span>
+          <h2>Add Other Expenses</h2>
+          <p>Clear and concise space for adding other expenses. Our add-on simplifies expense management, making it easy for users to track and submit expenses directly from Google Sheets.</p>
+          <p>The downloadable form combines both travel and other expenses, calculating totals and subtracting any cash advances.</p>
+        </div>
+        <div class="feature-image">
+          <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/A0xlOxvg1nCroQqW/screenshot-2025-05-04-at-1.44.21a-pm-ALpeNoXgzotJoep8.png" alt="Add other expenses in Travel Expenses+">
+        </div>
+      </div>
+
+      <div class="feature-block">
+        <div class="feature-text">
+          <span class="feature-number">03</span>
+          <h2>Submit All Expenses</h2>
+          <p>With its plain yet effective layout, customise it widely and easily — change colours, add your own logos — making it suitable for your own needs or to resemble a corporate template prior to printing or emailing out.</p>
+        </div>
+        <div class="feature-image">
+          <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/A0xlOxvg1nCroQqW/screenshot-2025-05-04-at-1.46.45a-pm-mePxon1381fbEJjg.png" alt="Submit expenses form">
+        </div>
+      </div>
+
+      <div class="feature-block feature-block--reverse">
+        <div class="feature-text">
+          <span class="feature-number">04</span>
+          <h2>Archive Expenses Data</h2>
+          <p>Archive and clear the data at the end of each accounting period with the click of a button — ready to reuse the template for the subsequent period.</p>
+        </div>
+        <div class="feature-image">
+          <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=366,fit=crop/A0xlOxvg1nCroQqW/screenshot-2025-06-26-at-6.48.53a-am-AMq8ajn6Bphypv8W.png" alt="Archive expenses data">
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Ready to simplify your expenses?</h2>
+      <p>Free to install. Pro features from just £20/year.</p>
+      <a href="https://workspace.google.com/marketplace/app/travel_expenses+/465339415055" class="btn btn-primary" target="_blank">Get Travel Expenses+</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="https://geekinacape.com" class="footer-brand">Geek in a Cape</a>
+      <span class="footer-tagline">'Spired Solutions</span>
+      <a href="mailto:reachingout@geekinacape.com">reachingout@geekinacape.com</a>
+      <p class="footer-copy">© 2025. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+</body>
+</html>
